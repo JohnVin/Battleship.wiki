@@ -7,8 +7,8 @@
 
 
 **DiscoveryController.vb**
-*This file is well documented.
-*The battle phase is handled by the DiscoveryController.
+* This file is well documented.
+* The battle phase is handled by the DiscoveryController.
 
 
 
