@@ -60,9 +60,52 @@
 * This file has comprehensive documentation for all functions.
 * The AIPlayer is a type of player. It can only deploy ships, it also has the functionality to generate coordinates and shoot at tiles.
 
+***
 
+**AttackResult.vb**
+*This file contains comprehensive documentation.
+*AttackResult gives the result after a shot has been made.
 
+**BattleShipsGame.vb**
+*This file contains comprehensive documentation.
+*The BattleSHipsGame controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game. It also allows players to shoot and swap turns between players. It will also check if players are destroyed.
 
+**Direction.vb**
+*This file contains comprehensive documentation for the enumeration.
+*This enumeration represents the direction the ship can be oriented.
 
+**ISeaGrid.vb**
+*This file contains comprehensive documentation.
+*The ISeaGrid defines the read only interface of a grid. This allows each player to see and attack their opponents grid.
 
+**Player.vb**
+*This file contains comprehensive documentation.
+*This file specifies that player has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are destroyed.
 
+**ResultOfAttack.vb**
+*This file contains comprehensive documentation for the enumeration.
+*This is an enumeration that represents the result of an attack.
+
+**SeaGrid.vb**
+*This file contains comprehensive documentation.
+*The SeaGrid is the grid upon which the ships are deployed. The grid is viewable via the ISeaGrid interface as a read only grid. This can be used in conjuncture with the SeaGridAdapter to mask the position of the ships.
+
+**SeaGridAdapter.vb**
+*This file contains comprehensive documentation.
+*The SeaGridAdapter allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
+
+**Ship.vb**
+*This file contains comprehensive documentation.
+*A ship has all the details about itself. For example the shipname, size, number of hits taken and the location. It's able to add tiles, remove, hits taken and if its deployed and destroyed. Deployment information is supplied to allow ships to be drawn.
+
+**ShipName.vb**
+*This file contains comprehensive documentation for the enumeration.
+*An enumeration representing the names of all of the ships in the game.
+
+**Tile.vb**
+*This file contains comprehensive documentation.
+*Tile knows its location on the grid, if it is a ship and if it has been shot before.
+
+**TileView.vb**
+*This file contains comprehensive documentation.
+*Tile view is an enumeration that represents the values that are visible for a given tile.
