@@ -1,5 +1,7 @@
 #**Existing Code Documentation**
 
+There is a vast amount of XML documentation available in each in .vb file that has been supplied, with the exception of one or two missing bits of documentation.
+
 **DeploymentController.vb**    
 * This file is well documented.
 * This file controls the players actions during the deployment phase.
