@@ -24,9 +24,6 @@
 * Certain parts of the file are documented, undocumented portions are fairly self explanatory.
 * This file is responsible for loading fonts, images, sounds, music.
 
-**GameState.vb**    
-* This file is well documented.
-* The Gamestates represent the state of the Battleships game play. This is used to ontrol the actions and view displayed to the player.
 
 **HighScoreController.vb**    
 * This file is well documented.
@@ -40,9 +37,7 @@
 * This file lacks documentation for some public and private functions.
 * This file includes a number of utility methods for drawing and interaction with the mouse.
 
-## **Model**
-
-### AI
+## AI
 
 **AIHardPlayer.vb**
 * This file has comprehensive documentation for all functions.
@@ -70,10 +65,6 @@
 *This file contains comprehensive documentation.
 *The BattleSHipsGame controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game. It also allows players to shoot and swap turns between players. It will also check if players are destroyed.
 
-**Direction.vb**
-*This file contains comprehensive documentation for the enumeration.
-*This enumeration represents the direction the ship can be oriented.
-
 **ISeaGrid.vb**
 *This file contains comprehensive documentation.
 *The ISeaGrid defines the read only interface of a grid. This allows each player to see and attack their opponents grid.
@@ -81,10 +72,6 @@
 **Player.vb**
 *This file contains comprehensive documentation.
 *This file specifies that player has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are destroyed.
-
-**ResultOfAttack.vb**
-*This file contains comprehensive documentation for the enumeration.
-*This is an enumeration that represents the result of an attack.
 
 **SeaGrid.vb**
 *This file contains comprehensive documentation.
@@ -98,14 +85,28 @@
 *This file contains comprehensive documentation.
 *A ship has all the details about itself. For example the shipname, size, number of hits taken and the location. It's able to add tiles, remove, hits taken and if its deployed and destroyed. Deployment information is supplied to allow ships to be drawn.
 
-**ShipName.vb**
-*This file contains comprehensive documentation for the enumeration.
-*An enumeration representing the names of all of the ships in the game.
+## Enumerations
 
 **Tile.vb**
 *This file contains comprehensive documentation.
 *Tile knows its location on the grid, if it is a ship and if it has been shot before.
 
+**ShipName.vb**
+*This file contains comprehensive documentation for the enumeration.
+*An enumeration representing the names of all of the ships in the game.
+
 **TileView.vb**
 *This file contains comprehensive documentation.
 *Tile view is an enumeration that represents the values that are visible for a given tile.
+
+**ResultOfAttack.vb**
+*This file contains comprehensive documentation for the enumeration.
+*This is an enumeration that represents the result of an attack.
+
+**Direction.vb**
+*This file contains comprehensive documentation for the enumeration.
+*This enumeration represents the direction the ship can be oriented.
+
+**GameState.vb**    
+* This file is well documented.
+* The Gamestates enumeration represents the state of the Battleships game play. This is used to control the actions and view displayed to the player.
