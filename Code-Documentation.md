@@ -20,3 +20,22 @@
 * This file is well documented.
 * This file acts as the main for the project. It's job is to load resources, draw the screen and handle user input.
 
+**GameResources.vb**    
+* Certain parts of the file are documented, undocumented portions are fairly self explanatory.
+* This file is responsible for loading fonts, images, sounds, music.
+
+**GameState.vb**    
+* This file is well documented.
+* The Gamestates represent the state of the Battleships game play. This is used to ontrol the actions and view displayed to the player.
+
+**HighScoreController.vb**    
+* This file is well documented.
+* Controls displaying and collecting high score data.
+
+**MenuController.vb**    
+* This file is well documented.
+* The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.
+
+**UtilityFunctions.vb**    
+* This file lacks documentation for some public and private functions.
+* This file includes a number of utility methods for drawing and interaction with the mouse.
