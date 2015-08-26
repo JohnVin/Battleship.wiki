@@ -42,10 +42,27 @@
 
 ## **Model**
 
-## AI
+### AI
 
 **AIHardPlayer.vb**
 * This file has comprehensive documentation for all functions.
 * AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship titles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
+
+**AIMediumPlayer.vb**
+* This file has comprehensive documentation for all functions.
+* The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship.
+
+**AIOption.vb**
+* This file has documentation for the enum it contains.
+* The file contains an enum for the different AI levels.
+
+**AIPlayer.vb**
+* This file has comprehensive documentation for all functions.
+* The AIPlayer is a type of player. It can only deploy ships, it also has the functionality to generate coordinates and shoot at tiles.
+
+
+
+
+
 
 
