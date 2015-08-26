@@ -39,3 +39,13 @@
 **UtilityFunctions.vb**    
 * This file lacks documentation for some public and private functions.
 * This file includes a number of utility methods for drawing and interaction with the mouse.
+
+## **Model**
+
+## AI
+
+**AIHardPlayer.vb**
+* This file has comprehensive documentation for all functions.
+* AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship titles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
+
+
