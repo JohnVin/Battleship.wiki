@@ -1,3 +1,17 @@
+John:
+Looked through the source code files to find ones that needed comments vs those that already had comments.
+Found that some files needed commenting.
+Some are in more need of commenting than others.
+The list in order of importance by work to be done is as follows:
+
+GameResources.vb
+Player.vb
+GameController.vb
+GameLogic.vb
+GameState.vb
+Ship.vb
+UtilityFunctions.vb
+
 #**Existing Code Documentation**
 
 There is a vast amount of XML documentation available in each in .vb file that has been supplied, with the exception of one or two missing bits of documentation.
@@ -11,7 +25,10 @@ There is a vast amount of XML documentation available in each in .vb file that h
 * The battle phase is handled by the DiscoveryController.
 
 **EndingGameController.vb**    
-* This file is well documented.
+ Following routines need comments
+Work backward to stop line numbers from shifting too much.
+  (112) Private Sub PlayHitSequence
+  (122) Private Sub PlayMissSequence
 * The EndingGameController is responsible for managing the interactions at the end of a game.
 
 **GameController.vb**    
@@ -19,11 +36,32 @@ There is a vast amount of XML documentation available in each in .vb file that h
 * The GameController is responsible for controlling the game, managing user input, and displaying the current state of the game.
 
 **GameLogic.vb**    
-* This file is well documented.
+ Module GameLogic Needs Comments
 * This file acts as the main for the project. It's job is to load resources, draw the screen and handle user input.
 
 **GameResources.vb**    
-* Certain parts of the file are documented, undocumented portions are fairly self explanatory.
+Work backward to stop line numbers from shifting too much.
+ Following routines need comments
+  (4) Public Module GameResources
+  (6) Private Sub LoadFonts
+  (13) Private Sub LoadImages
+  (39) Private Sub LoadSounds
+  (49) Private Sub LoadMusic
+  (142) Private Sub ShowLoadingScreen
+  (158) Private Sub PlaySwinGameIntro
+  (177) Private Sub ShowMessage
+  (192) Private Sub EndLoadingScreen
+  (206) Private Sub NewFont
+  (210) Private Sub NewImage
+  (214) Private Sub NewTransparentColorImage
+  (218) Private Sub NewTransparentColourImage DUPLCATE ROUTINE???
+  (222) Private Sub NewSound
+  (226) Private Sub NewMusic
+  (230) Private Sub FreeFonts
+  (237) Private Sub FreeImages
+  (244) Private Sub FreeSounds
+  (251) Private Sub FreeMusic
+  (258) Public Sub FreeResources
 * This file is responsible for loading fonts, images, sounds, music.
 
 
@@ -72,7 +110,12 @@ There is a vast amount of XML documentation available in each in .vb file that h
 * The ISeaGrid defines the read only interface of a grid. This allows each player to see and attack their opponents grid.
 
 **Player.vb**
-* This file contains comprehensive documentation.
+Work backward to stop line numbers from shifting too much.
+ Following routines need comments
+  (84) Public ReadOnly Property IsDestroyed
+  (117) Public ReadOnly Property Hits
+  (134) Public ReadOnly Property Score
+  (201) Public Overridable Sub RandomizeDeployment
 * This file specifies that player has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are destroyed.
 
 **SeaGrid.vb**
